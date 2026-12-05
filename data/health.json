@@ -1,8 +1,8 @@
 {
-  "swept_at": 1796481389,
-  "channels_swept": 915,
+  "swept_at": 1796491206,
+  "channels_swept": 916,
   "measured_this_run": 114,
-  "ok_count": 745,
+  "ok_count": 746,
   "fail_count": 170,
   "elapsed_seconds": 1800,
   "results": [
@@ -65,6 +65,17 @@
       "id": "27",
       "name": "",
       "checked_at": 1794070498,
+      "status": "ok",
+      "fail_reason": null,
+      "daddy_endpoint": null,
+      "host": null,
+      "first_segment_url": null,
+      "source": "home"
+    },
+    {
+      "id": "28",
+      "name": "",
+      "checked_at": 1796483810,
       "status": "ok",
       "fail_reason": null,
       "daddy_endpoint": null,
@@ -988,7 +999,7 @@
     {
       "id": "125",
       "name": "astro supersport 3",
-      "checked_at": 1796481012,
+      "checked_at": 1796491206,
       "status": "ok",
       "fail_reason": null,
       "daddy_endpoint": null,
@@ -5036,11 +5047,11 @@
     {
       "id": "591",
       "name": "sky sport 4 nz",
-      "checked_at": 1792029590,
+      "checked_at": 1796483574,
       "status": "ok",
       "fail_reason": null,
       "daddy_endpoint": null,
-      "host": "edge.cowedd4855ws.sbs",
+      "host": null,
       "first_segment_url": null,
       "source": "home"
     },
