@@ -1,9 +1,9 @@
 {
-  "swept_at": 1795531814,
-  "channels_swept": 914,
+  "swept_at": 1796481389,
+  "channels_swept": 915,
   "measured_this_run": 114,
-  "ok_count": 743,
-  "fail_count": 171,
+  "ok_count": 745,
+  "fail_count": 170,
   "elapsed_seconds": 1800,
   "results": [
     {
@@ -31,7 +31,7 @@
     {
       "id": "11",
       "name": "",
-      "checked_at": 1792239337,
+      "checked_at": 1796477637,
       "status": "ok",
       "fail_reason": null,
       "daddy_endpoint": null,
@@ -966,11 +966,11 @@
     {
       "id": "123",
       "name": "astro supersport 1",
-      "checked_at": 1793720691,
+      "checked_at": 1796478615,
       "status": "ok",
       "fail_reason": null,
       "daddy_endpoint": null,
-      "host": "edge.wedd48c.top",
+      "host": null,
       "first_segment_url": null,
       "source": "home"
     },
@@ -988,7 +988,7 @@
     {
       "id": "125",
       "name": "astro supersport 3",
-      "checked_at": 1794067980,
+      "checked_at": 1796481012,
       "status": "ok",
       "fail_reason": null,
       "daddy_endpoint": null,
@@ -1283,6 +1283,17 @@
       "source": "home"
     },
     {
+      "id": "164",
+      "name": "",
+      "checked_at": 1796481389,
+      "status": "ok",
+      "fail_reason": null,
+      "daddy_endpoint": null,
+      "host": null,
+      "first_segment_url": null,
+      "source": "home"
+    },
+    {
       "id": "168",
       "name": "",
       "checked_at": 1792010492,
@@ -1351,7 +1362,7 @@
     {
       "id": "230",
       "name": "dazn 1 uk",
-      "checked_at": 1794087891,
+      "checked_at": 1796476367,
       "status": "down",
       "fail_reason": "resolve-failed",
       "daddy_endpoint": null,
@@ -4519,11 +4530,11 @@
     {
       "id": "545",
       "name": "yes movies comedy israel",
-      "checked_at": 1794087892,
-      "status": "down",
-      "fail_reason": "resolve-failed",
+      "checked_at": 1796476322,
+      "status": "ok",
+      "fail_reason": null,
       "daddy_endpoint": null,
-      "host": null,
+      "host": "4169it.7odxv0l067ka.net",
       "first_segment_url": null,
       "source": "home"
     },
@@ -5179,7 +5190,7 @@
     {
       "id": "605",
       "name": "dubai sports 2 uae",
-      "checked_at": 1794087891,
+      "checked_at": 1796476367,
       "status": "down",
       "fail_reason": "resolve-failed",
       "daddy_endpoint": null,
@@ -10008,7 +10019,7 @@
     {
       "id": "1065",
       "name": "canal+ sport 3 sk",
-      "checked_at": 1794087891,
+      "checked_at": 1796476367,
       "status": "down",
       "fail_reason": "resolve-failed",
       "daddy_endpoint": null,
@@ -10019,7 +10030,7 @@
     {
       "id": "1066",
       "name": "canal+ sport 4 sk",
-      "checked_at": 1794087891,
+      "checked_at": 1796476367,
       "status": "down",
       "fail_reason": "resolve-failed",
       "daddy_endpoint": null,
