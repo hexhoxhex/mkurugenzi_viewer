@@ -2,20 +2,6 @@
   {
     "category": "Upcoming Events",
     "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ UEFA Champions League – League Phase Matchday 8 | Europe | 28 January 2027",
-    "channels": [
-      {
-        "id": "31",
-        "name": "TNT Sport 1"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "Upcoming Events",
-    "date": "2026-12-16",
     "time": "23:00",
     "title": "🎾🇦🇺 Adelaide International | Adelaide, Australia | 11–16 January 2027",
     "channels": [
@@ -25,35 +11,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "TV Shows",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "📺 General Hospital S64, E70",
-    "channels": [
-      {
-        "id": "766",
-        "name": "ABC NY USA"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "TV Shows",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "📺 Divorce Court S28, E67",
-    "channels": [
-      {
-        "id": "654",
-        "name": "FOX 5+ USA"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "TV Shows",
@@ -67,771 +25,7 @@
       }
     ],
     "start_unix": 1797458400,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ England - League Cup : Liverpool 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs AFC Bournemouth 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "channels": [
-      {
-        "id": "106",
-        "name": "Paramount+"
-      },
-      {
-        "id": "1228",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "350",
-        "name": "ITV 1 UK"
-      },
-      {
-        "id": "35",
-        "name": "Sky Sports Football UK"
-      },
-      {
-        "id": "38",
-        "name": "Sky Sports Main Event"
-      },
-      {
-        "id": "116",
-        "name": "beIN Sports 1 France"
-      },
-      {
-        "id": "158",
-        "name": "Sky Sport Premier League DE"
-      },
-      {
-        "id": "454",
-        "name": "Sport TV3 Portugal"
-      },
-      {
-        "id": "400",
-        "name": "Digi Sport 1 Romania"
-      },
-      {
-        "id": "493",
-        "name": "beIN SPORTS Australia 3"
-      },
-      {
-        "id": "819",
-        "name": "TV3+ Denmark"
-      },
-      {
-        "id": "1021",
-        "name": "Nova Sport 1 CZ"
-      },
-      {
-        "id": "149",
-        "name": "ESPN Argentina"
-      },
-      {
-        "id": "913",
-        "name": "Cytavision Sports 3 Cyprus"
-      },
-      {
-        "id": "466",
-        "name": "Diema Sport 2 Bulgaria"
-      },
-      {
-        "id": "432",
-        "name": "Arena Sport 1 Croatia"
-      },
-      {
-        "id": "139",
-        "name": "Arena 3 Premium Serbia"
-      },
-      {
-        "id": "926",
-        "name": "ESPN2 Mexico"
-      },
-      {
-        "id": "572",
-        "name": "V Sport Premium"
-      },
-      {
-        "id": "81",
-        "name": "ESPN Brazil"
-      },
-      {
-        "id": "414",
-        "name": "SuperSport Premier League"
-      },
-      {
-        "id": "412",
-        "name": "Supersport Grandstand"
-      },
-      {
-        "id": "92",
-        "name": "beIN Sports HD 2"
-      },
-      {
-        "id": "90",
-        "name": "beIN Sports English 2"
-      },
-      {
-        "id": "141",
-        "name": "Sport 2 Israel"
-      },
-      {
-        "id": "3001",
-        "name": "ITV 1 UK"
-      },
-      {
-        "id": "3051",
-        "name": "beIN Sports 1 France"
-      },
-      {
-        "id": "5015",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "5031",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "5032",
-        "name": "Backup Stream (UHD)"
-      },
-      {
-        "id": "4101",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "4103",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "4113",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "5041",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "2002",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ Coppa Italia : Napoli 🇮🇹 vs Fiorentina 🇮🇹",
-    "channels": [
-      {
-        "id": "854",
-        "name": "Italia 1"
-      },
-      {
-        "id": "1229",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "550",
-        "name": "Viaplay Sports 2 UK"
-      },
-      {
-        "id": "799",
-        "name": "Premier Sports 2 Ireland"
-      },
-      {
-        "id": "445",
-        "name": "DAZN1 Spain"
-      },
-      {
-        "id": "426",
-        "name": "DAZN1 DE"
-      },
-      {
-        "id": "136",
-        "name": "Match! Football 1 Russia"
-      },
-      {
-        "id": "127",
-        "name": "Match TV Russia"
-      },
-      {
-        "id": "619",
-        "name": "DSports 1 Argentina"
-      },
-      {
-        "id": "289",
-        "name": "Sport TV4 Portugal"
-      },
-      {
-        "id": "129",
-        "name": "Polsat Sport 3 Poland"
-      },
-      {
-        "id": "631",
-        "name": "Nova Sports 1 Greece"
-      },
-      {
-        "id": "1034",
-        "name": "Sport 1 CZ"
-      },
-      {
-        "id": "914",
-        "name": "Cytavision Sports 4 Cyprus"
-      },
-      {
-        "id": "434",
-        "name": "Arena Sport 3 Croatia"
-      },
-      {
-        "id": "474",
-        "name": "MAX Sport 3 Bulgaria"
-      },
-      {
-        "id": "750",
-        "name": "MBC Action"
-      },
-      {
-        "id": "11",
-        "name": "Arena 4 Premium Serbia"
-      },
-      {
-        "id": "393",
-        "name": "Ziggo Sport NL"
-      },
-      {
-        "id": "919",
-        "name": "Ziggo Sport 3 NL"
-      },
-      {
-        "id": "3002",
-        "name": "Viaplay Sports 2 UK"
-      },
-      {
-        "id": "5020",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "4111",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "4107",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "5042",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ Spain - Copa del Rey : Sant Andreu 🇪🇸 vs Valencia 🇪🇸",
-    "channels": [
-      {
-        "id": "107",
-        "name": "ESPN+ USA"
-      },
-      {
-        "id": "1232",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "12",
-        "name": "M+ LALIGA TV 2"
-      },
-      {
-        "id": "3029",
-        "name": "M+ LALIGA TV 2"
-      },
-      {
-        "id": "5019",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "4108",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ Spain - Copa del Rey : Rayo Majadahonda 🇪🇸 vs Osasuna 🇪🇸",
-    "channels": [
-      {
-        "id": "108",
-        "name": "ESPN+ USA"
-      },
-      {
-        "id": "1233",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "13",
-        "name": "Movistar Liga de Campeones 3"
-      },
-      {
-        "id": "3027",
-        "name": "Movistar Liga de Campeones 3"
-      },
-      {
-        "id": "5018",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "4109",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ Spain - Copa del Rey : Mirandés 🇪🇸 vs Deportivo La Coruña 🇪🇸",
-    "channels": [
-      {
-        "id": "109",
-        "name": "ESPN+ USA"
-      },
-      {
-        "id": "1234",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "14",
-        "name": "M+ LALIGA TV 3"
-      },
-      {
-        "id": "3028",
-        "name": "M+ LALIGA TV 3"
-      },
-      {
-        "id": "5017",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "4110",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ Spain - Copa del Rey : Arosa 🇪🇸 vs Atlético Madrid 🇪🇸",
-    "channels": [
-      {
-        "id": "84",
-        "name": "M+ LALIGA TV"
-      },
-      {
-        "id": "1231",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "451",
-        "name": "Viaplay Sports 1 UK"
-      },
-      {
-        "id": "771",
-        "name": "Premier Sports 1 Ireland"
-      },
-      {
-        "id": "137",
-        "name": "Match! Football 2 Russia"
-      },
-      {
-        "id": "71",
-        "name": "Eleven Sports 1 Poland"
-      },
-      {
-        "id": "398",
-        "name": "Ziggo Sport 2 NL"
-      },
-      {
-        "id": "85",
-        "name": "ESPN4 Brazil"
-      },
-      {
-        "id": "475",
-        "name": "MAX Sport 4 Bulgaria"
-      },
-      {
-        "id": "401",
-        "name": "Digi Sport 2 Romania"
-      },
-      {
-        "id": "583",
-        "name": "Prima Sport 1 Romania"
-      },
-      {
-        "id": "143",
-        "name": "Sport 4 Israel"
-      },
-      {
-        "id": "3030",
-        "name": "M+ LALIGA TV"
-      },
-      {
-        "id": "5016",
-        "name": "Backup Stream"
-      },
-      {
-        "id": "4106",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ UEFA Women Champions League : Servette Geneve FC W vs Paris FC W",
-    "channels": [
-      {
-        "id": "175",
-        "name": "Paramount+"
-      },
-      {
-        "id": "1235",
-        "name": "Event SD Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ UEFA Women's Champions League : Bayern W 🇩🇪 vs Barcelona W 🇪🇸",
-    "channels": [
-      {
-        "id": "167",
-        "name": "Paramount+"
-      },
-      {
-        "id": "1242",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "308",
-        "name": "CBS Sports Network"
-      },
-      {
-        "id": "110",
-        "name": "TV3 Spain"
-      },
-      {
-        "id": "712",
-        "name": "beIN Sports Malaysia"
-      },
-      {
-        "id": "1033",
-        "name": "ČT Sport CZ"
-      },
-      {
-        "id": "375",
-        "name": "ESPN Deportes"
-      },
-      {
-        "id": "128",
-        "name": "TVP Sport Poland"
-      },
-      {
-        "id": "82",
-        "name": "ESPN2 Brazil"
-      },
-      {
-        "id": "95",
-        "name": "beIN Sports HD 5"
-      },
-      {
-        "id": "3013",
-        "name": "Magenta Sport"
-      },
-      {
-        "id": "5035",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ UEFA Women's Champions League : PSG W 🇫🇷 vs Juventus W 🇮🇹",
-    "channels": [
-      {
-        "id": "168",
-        "name": "Paramount+"
-      },
-      {
-        "id": "1236",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "645",
-        "name": "L'Equipe France"
-      },
-      {
-        "id": "94",
-        "name": "beIN Sports HD 4"
-      },
-      {
-        "id": "5039",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ UEFA Women's Champions League : OL Lyonnes W 🇫🇷 vs Häcken Damer W 🇸🇪",
-    "channels": [
-      {
-        "id": "169",
-        "name": "Paramount+"
-      },
-      {
-        "id": "1237",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "26",
-        "name": "TV12 Sweden"
-      },
-      {
-        "id": "5037",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ UEFA Women's Champions League : Manchester City W 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Austria Wien W 🇦🇹",
-    "channels": [
-      {
-        "id": "170",
-        "name": "Paramount+"
-      },
-      {
-        "id": "1238",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "713",
-        "name": "beIN Sports 2 Malaysia"
-      },
-      {
-        "id": "23",
-        "name": "ORF Sport+ Austria"
-      },
-      {
-        "id": "98",
-        "name": "beIN Sports HD 8"
-      },
-      {
-        "id": "5034",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ UEFA Women's Champions League : OH Leuven W 🇧🇪 vs Chelsea FC W 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "channels": [
-      {
-        "id": "171",
-        "name": "Paramount+"
-      },
-      {
-        "id": "1239",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "15",
-        "name": "Ketnet NL"
-      },
-      {
-        "id": "5038",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ UEFA Women's Champions League : Køge W 🇩🇰 vs SL Benfica W 🇵🇹",
-    "channels": [
-      {
-        "id": "172",
-        "name": "Paramount+"
-      },
-      {
-        "id": "1240",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "720",
-        "name": "RTP2 Portugal"
-      },
-      {
-        "id": "5036",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ UEFA Women's Champions League : Inter Milano W 🇮🇹 vs Arsenal W 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "channels": [
-      {
-        "id": "173",
-        "name": "Paramount+"
-      },
-      {
-        "id": "1241",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "156",
-        "name": "NRK2 Norway"
-      },
-      {
-        "id": "97",
-        "name": "beIN Sports HD 7"
-      },
-      {
-        "id": "5033",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ UEFA Women's Champions League : Roma W 🇮🇹 vs Real Madrid W 🇪🇸",
-    "channels": [
-      {
-        "id": "174",
-        "name": "Paramount+"
-      },
-      {
-        "id": "1243",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "714",
-        "name": "beIN Sports 3 Malaysia"
-      },
-      {
-        "id": "798",
-        "name": "ESPN4 Argentina"
-      },
-      {
-        "id": "96",
-        "name": "beIN Sports HD 6"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "⚽ Netherlands - KNVB Cup : PSV 🇳🇱 vs Vitesse 🇳🇱",
-    "channels": [
-      {
-        "id": "151",
-        "name": "ESPN+ USA"
-      },
-      {
-        "id": "1230",
-        "name": "Event SD Stream"
-      },
-      {
-        "id": "379",
-        "name": "ESPN 1 NL"
-      },
-      {
-        "id": "103",
-        "name": "Sportklub 3 Croatia"
-      },
-      {
-        "id": "991",
-        "name": "Polsat Sport Premium 1 Poland"
-      },
-      {
-        "id": "620",
-        "name": "DSports 2 Argentina"
-      },
-      {
-        "id": "455",
-        "name": "DAZN1 Portugal"
-      },
-      {
-        "id": "571",
-        "name": "Sportdigital FUSSBALL"
-      },
-      {
-        "id": "6",
-        "name": "Kanal 1 Sport Slovakia"
-      },
-      {
-        "id": "3088",
-        "name": "ESPN 1 NL"
-      },
-      {
-        "id": "4104",
-        "name": "Backup Stream"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "All Soccer Events",
@@ -881,7 +75,7 @@
       }
     ],
     "start_unix": 1797453900,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Snooker",
@@ -895,7 +89,7 @@
       }
     ],
     "start_unix": 1797454800,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Snooker",
@@ -909,25 +103,7 @@
       }
     ],
     "start_unix": 1797454800,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "Basketball",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "🏀 Slovenia 1. A SKL : KK Krka Novo Mesto 🇸🇮 vs Perspektiva Ilirija 🇸🇮",
-    "channels": [
-      {
-        "id": "152",
-        "name": "STV 1 Slovenia"
-      },
-      {
-        "id": "59",
-        "name": "Sportklub 9 Croatia"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Men's College Basketball",
@@ -941,7 +117,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Men's College Basketball",
@@ -955,7 +131,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Men's College Basketball",
@@ -969,7 +145,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Men's College Basketball",
@@ -983,7 +159,7 @@
       }
     ],
     "start_unix": 1797463800,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Men's College Basketball",
@@ -997,7 +173,7 @@
       }
     ],
     "start_unix": 1797463800,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Men's College Basketball",
@@ -1011,7 +187,7 @@
       }
     ],
     "start_unix": 1797463800,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Men's College Basketball",
@@ -1025,7 +201,7 @@
       }
     ],
     "start_unix": 1797463800,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Men's College Basketball",
@@ -1039,7 +215,7 @@
       }
     ],
     "start_unix": 1797463800,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Women's College Basketball",
@@ -1053,7 +229,7 @@
       }
     ],
     "start_unix": 1797458400,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Women's College Basketball",
@@ -1067,7 +243,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Women's College Basketball",
@@ -1081,7 +257,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Women's College Basketball",
@@ -1095,7 +271,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Women's College Basketball",
@@ -1109,7 +285,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Women's College Basketball",
@@ -1123,7 +299,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Women's College Basketball",
@@ -1137,7 +313,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Women's College Basketball",
@@ -1151,7 +327,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Women's College Basketball",
@@ -1165,7 +341,7 @@
       }
     ],
     "start_unix": 1797462900,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Women's College Basketball",
@@ -1179,40 +355,12 @@
       }
     ],
     "start_unix": 1797463800,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "Futsal",
-    "date": "2026-12-16",
-    "time": "20:30",
-    "title": "⚽ Liga SportZone : Ferreira do Zezere 🇵🇹 vs Sporting 🇵🇹",
-    "channels": [
-      {
-        "id": "74",
-        "name": "Sport TV2 Portugal"
-      }
-    ],
-    "start_unix": 1797453000,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "Horse Racing",
-    "date": "2026-12-16",
-    "time": "19:55",
-    "title": "🏇 V86 Direct from Solvalla / Bjerke 🇸🇪🇳🇴",
-    "channels": [
-      {
-        "id": "707",
-        "name": "TV4 Sportkanalen"
-      }
-    ],
-    "start_unix": 1797450900,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "KHL/MHL Ice Hockey",
     "date": "2026-12-16",
-    "time": "20:12",
+    "time": "23:43",
     "title": "Russia KHL/MHL",
     "channels": [
       {
@@ -1220,13 +368,13 @@
         "name": "KHL TV"
       }
     ],
-    "start_unix": 1797451920,
-    "scraped_at_unix": 1797460274
+    "start_unix": 1797464580,
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "KHL/MHL Ice Hockey",
     "date": "2026-12-16",
-    "time": "20:12",
+    "time": "23:43",
     "title": "Russia KHL/MHL",
     "channels": [
       {
@@ -1234,8 +382,8 @@
         "name": "KHL Prime"
       }
     ],
-    "start_unix": 1797451920,
-    "scraped_at_unix": 1797460274
+    "start_unix": 1797464580,
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "QMJHL Ice Hockey",
@@ -1249,7 +397,7 @@
       }
     ],
     "start_unix": 1797462000,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   },
   {
     "category": "Volleyball",
@@ -1263,38 +411,6 @@
       }
     ],
     "start_unix": 1797456600,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "Water polo",
-    "date": "2026-12-16",
-    "time": "19:45",
-    "title": "🤽 Pagkosmio Kypello Polo Gynaikon 2027 : Greece W 🇬🇷 vs Spain W 🇪🇸",
-    "channels": [
-      {
-        "id": "24",
-        "name": "ERT 2 Greece"
-      }
-    ],
-    "start_unix": 1797450300,
-    "scraped_at_unix": 1797460274
-  },
-  {
-    "category": "Winter Sports",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "title": "🥌 Grand Slam of Curling 🇨🇦",
-    "channels": [
-      {
-        "id": "406",
-        "name": "Sportsnet Ontario"
-      },
-      {
-        "id": "407",
-        "name": "Sportsnet West"
-      }
-    ],
-    "start_unix": 1797451200,
-    "scraped_at_unix": 1797460274
+    "scraped_at_unix": 1797464697
   }
 ]
