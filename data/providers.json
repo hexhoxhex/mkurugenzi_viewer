@@ -27,7 +27,9 @@
     "Icefy"
   ],
   "disabled": [
-    "Icefy"
+    "Icefy",
+    "VidNest",
+    "VixSrc"
   ],
-  "notes": "2026-10-11: 7Movies (vidrift API, app v0.1.292+) added FIRST, MovieBox second - MovieBox rations free plays per session (limited=true, freeNum=3), so it is now the backup. Older app versions ignore the name. Disable '7Movies' here if its API breaks. 2026-08-26: Icefy DISABLED \u2014 its host now 403s at the root and every /movie and /tv endpoint 404s, so it can only ever add a dead hop to the failover chain. Verified across 3 titles. Re-enable by clearing 'disabled' if it comes back. VidNest/VixSrc/4KHDHub verified serving playable streams the same day."
+  "notes": "2026-12-17: VidNest and VixSrc DISABLED - measured dead with the app's source check (v0.1.326): VidNest's API host new.vidnest.fun answers 523 on every title (the site was rebuilt), and VixSrc answers its 404 page for every title tried (The Matrix, The Dark Knight, Inception, Oppenheimer). Each cost every search a 30 s timeout. Re-enable by removing them from 'disabled' once the app's check shows them serving again. Working: 7Movies (27/27 titles), MovieBox (after the play v2 fix in v0.1.326), 4KHDHub (11/27, upstream quota/mirror failures). 2026-10-11: 7Movies (vidrift API, app v0.1.292+) added FIRST, MovieBox second - MovieBox rations free plays per session (limited=true, freeNum=3), so it is now the backup. Older app versions ignore the name. Disable '7Movies' here if its API breaks. 2026-08-26: Icefy DISABLED \u2014 its host now 403s at the root and every /movie and /tv endpoint 404s, so it can only ever add a dead hop to the failover chain. Verified across 3 titles. Re-enable by clearing 'disabled' if it comes back. VidNest/VixSrc/4KHDHub verified serving playable streams the same day."
 }
