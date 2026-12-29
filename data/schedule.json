@@ -2,48 +2,6 @@
   {
     "category": "Upcoming Events",
     "date": "2026-12-29",
-    "time": "13:00",
-    "title": "🎾🇳🇿 ASB Classic | Auckland, New Zealand | 4–16 January 2027",
-    "channels": [
-      {
-        "id": "40",
-        "name": "Tennis Channel"
-      }
-    ],
-    "start_unix": 1798549200,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Upcoming Events",
-    "date": "2026-12-29",
-    "time": "13:30",
-    "title": "🏎️🇲🇽 Formula E – Mexico City ePrix Round 3 | Mexico City, Mexico | 16 January 2027",
-    "channels": [
-      {
-        "id": "424",
-        "name": "SuperSport Motorsport"
-      }
-    ],
-    "start_unix": 1798551000,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Upcoming Events",
-    "date": "2026-12-29",
-    "time": "14:00",
-    "title": "⛸️🇨🇭 ISU European Figure Skating Championships | Lausanne, Switzerland | 27–31 January 2027",
-    "channels": [
-      {
-        "id": "41",
-        "name": "EuroSport 1 UK"
-      }
-    ],
-    "start_unix": 1798552800,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Upcoming Events",
-    "date": "2026-12-29",
     "time": "15:00",
     "title": "🏁🇵🇹 Dakar Rally 2027 | Portugal & Morocco | 9–23 January 2027",
     "channels": [
@@ -53,7 +11,7 @@
       }
     ],
     "start_unix": 1798556400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Upcoming Events",
@@ -67,7 +25,7 @@
       }
     ],
     "start_unix": 1798559100,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Upcoming Events",
@@ -81,7 +39,7 @@
       }
     ],
     "start_unix": 1798560000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Upcoming Events",
@@ -95,7 +53,7 @@
       }
     ],
     "start_unix": 1798560000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Upcoming Events",
@@ -109,7 +67,7 @@
       }
     ],
     "start_unix": 1798561800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Upcoming Events",
@@ -123,7 +81,7 @@
       }
     ],
     "start_unix": 1798563600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Upcoming Events",
@@ -137,7 +95,7 @@
       }
     ],
     "start_unix": 1798563600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Upcoming Events",
@@ -151,7 +109,7 @@
       }
     ],
     "start_unix": 1798564500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Upcoming Events",
@@ -165,7 +123,7 @@
       }
     ],
     "start_unix": 1798566300,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Upcoming Events",
@@ -179,7 +137,7 @@
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Upcoming Events",
@@ -193,7 +151,7 @@
       }
     ],
     "start_unix": 1798574400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Upcoming Events",
@@ -207,7 +165,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "TV Shows",
@@ -221,7 +179,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "TV Shows",
@@ -235,7 +193,7 @@
       }
     ],
     "start_unix": 1798574400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "TV Shows",
@@ -249,7 +207,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -316,10 +274,22 @@
       {
         "id": "90",
         "name": "beIN Sports English 2"
+      },
+      {
+        "id": "3004",
+        "name": "Sky Sports Football UK"
+      },
+      {
+        "id": "4101",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "4109",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -330,10 +300,14 @@
       {
         "id": "157",
         "name": "Sky Sports+"
+      },
+      {
+        "id": "3034",
+        "name": "Sky Sports+"
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -348,10 +322,14 @@
       {
         "id": "468",
         "name": "Nova Sport Bulgaria"
+      },
+      {
+        "id": "3038",
+        "name": "Sky Sports+"
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -362,10 +340,18 @@
       {
         "id": "159",
         "name": "Sky Sports+"
+      },
+      {
+        "id": "3037",
+        "name": "Sky Sports+"
+      },
+      {
+        "id": "4005",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -376,10 +362,14 @@
       {
         "id": "160",
         "name": "Sky Sports+"
+      },
+      {
+        "id": "3036",
+        "name": "Sky Sports+"
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -390,10 +380,14 @@
       {
         "id": "161",
         "name": "Sky Sports+"
+      },
+      {
+        "id": "3035",
+        "name": "Sky Sports+"
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -404,10 +398,14 @@
       {
         "id": "162",
         "name": "Sky Sports+"
+      },
+      {
+        "id": "3033",
+        "name": "Sky Sports+"
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -418,10 +416,14 @@
       {
         "id": "163",
         "name": "Sky Sports+"
+      },
+      {
+        "id": "3032",
+        "name": "Sky Sports+"
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -432,10 +434,14 @@
       {
         "id": "164",
         "name": "Sky Sports+"
+      },
+      {
+        "id": "3040",
+        "name": "Sky Sports+"
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -446,10 +452,14 @@
       {
         "id": "165",
         "name": "Sky Sports+"
+      },
+      {
+        "id": "3031",
+        "name": "Sky Sports+"
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -464,10 +474,18 @@
       {
         "id": "308",
         "name": "CBS Sports Network"
+      },
+      {
+        "id": "3008",
+        "name": "Sky Sports+"
+      },
+      {
+        "id": "4108",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798574400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - Championship",
@@ -538,10 +556,22 @@
       {
         "id": "140",
         "name": "Sport 1 Israel"
+      },
+      {
+        "id": "3004",
+        "name": "Sky Sports Football UK"
+      },
+      {
+        "id": "4109",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "4004",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798575300,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -555,7 +585,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -569,7 +599,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -583,7 +613,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -597,7 +627,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -611,7 +641,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -625,7 +655,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -639,7 +669,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -653,7 +683,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -667,7 +697,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -681,7 +711,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -695,7 +725,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League One",
@@ -709,7 +739,7 @@
       }
     ],
     "start_unix": 1798574400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -723,7 +753,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -737,7 +767,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -751,7 +781,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -765,7 +795,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -779,7 +809,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -793,7 +823,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -807,7 +837,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -821,7 +851,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -835,7 +865,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -849,7 +879,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -863,7 +893,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - League Two",
@@ -877,7 +907,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - National League",
@@ -891,7 +921,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - National League",
@@ -905,7 +935,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "England - National League",
@@ -919,21 +949,7 @@
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Football U13 Events",
-    "date": "2026-12-29",
-    "time": "11:45",
-    "title": "⚽ Football U13 (Gran Canaria) : 1/2 Final B",
-    "channels": [
-      {
-        "id": "69",
-        "name": "Sportklub 5 Croatia"
-      }
-    ],
-    "start_unix": 1798544700,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Football U13 Events",
@@ -947,7 +963,7 @@
       }
     ],
     "start_unix": 1798561800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Football U13 Events",
@@ -961,7 +977,7 @@
       }
     ],
     "start_unix": 1798569000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Football U13 Events",
@@ -975,21 +991,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "All Soccer Events",
-    "date": "2026-12-29",
-    "time": "13:00",
-    "title": "⚽ Jordan League : Al Arabi 🇯🇴 vs Al Hussein 🇯🇴",
-    "channels": [
-      {
-        "id": "2",
-        "name": "Jordan TV Sport"
-      }
-    ],
-    "start_unix": 1798549200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1007,7 +1009,7 @@
       }
     ],
     "start_unix": 1798556400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1025,7 +1027,7 @@
       }
     ],
     "start_unix": 1798556400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1039,7 +1041,7 @@
       }
     ],
     "start_unix": 1798557900,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1057,7 +1059,7 @@
       }
     ],
     "start_unix": 1798559100,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1071,7 +1073,21 @@
       }
     ],
     "start_unix": 1798560000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
+  },
+  {
+    "category": "All Soccer Events",
+    "date": "2026-12-29",
+    "time": "16:45",
+    "title": "⚽ Algeria Ligue 1 : Temouchent vs USM Alger",
+    "channels": [
+      {
+        "id": "202",
+        "name": "ENTV Algeria"
+      }
+    ],
+    "start_unix": 1798562700,
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1082,10 +1098,14 @@
       {
         "id": "147",
         "name": "5Stars Israel"
+      },
+      {
+        "id": "1208",
+        "name": "Event SD Stream"
       }
     ],
     "start_unix": 1798565400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1096,10 +1116,14 @@
       {
         "id": "146",
         "name": "Sport 5 Live Israel"
+      },
+      {
+        "id": "1207",
+        "name": "Event SD Stream"
       }
     ],
     "start_unix": 1798565400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1110,10 +1134,14 @@
       {
         "id": "140",
         "name": "Sport 1 Israel"
+      },
+      {
+        "id": "1210",
+        "name": "Event SD Stream"
       }
     ],
     "start_unix": 1798566300,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1127,7 +1155,7 @@
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1142,10 +1170,14 @@
       {
         "id": "3",
         "name": "Sport TV+ Portugal"
+      },
+      {
+        "id": "4121",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1156,10 +1188,14 @@
       {
         "id": "611",
         "name": "ON Sport 1 Egypt"
+      },
+      {
+        "id": "4111",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1173,7 +1209,7 @@
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1184,10 +1220,18 @@
       {
         "id": "49",
         "name": "Sport TV1 Portugal"
+      },
+      {
+        "id": "3021",
+        "name": "Sport TV1 Portugal"
+      },
+      {
+        "id": "4118",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798569900,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1213,7 +1257,7 @@
       }
     ],
     "start_unix": 1798572600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1296,10 +1340,34 @@
       {
         "id": "142",
         "name": "Sport 3 Israel"
+      },
+      {
+        "id": "3001",
+        "name": "Sky Sports+ UK"
+      },
+      {
+        "id": "4102",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "5011",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "5046",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "5030",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "4003",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798572600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1414,10 +1482,38 @@
       {
         "id": "143",
         "name": "Sport 4 Israel"
+      },
+      {
+        "id": "3002",
+        "name": "Sky Sports Main Event"
+      },
+      {
+        "id": "4101",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "5012",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "5044",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "5045",
+        "name": "Backup Stream (UHD)"
+      },
+      {
+        "id": "5031",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "4002",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798572600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1532,10 +1628,38 @@
       {
         "id": "141",
         "name": "Sport 2 Israel"
+      },
+      {
+        "id": "3003",
+        "name": "Sky Sports Premier League UK"
+      },
+      {
+        "id": "4110",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "5013",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "5047",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "5048",
+        "name": "Backup Stream UHD"
+      },
+      {
+        "id": "5032",
+        "name": "Backup Stream"
+      },
+      {
+        "id": "4001",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798575300,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "All Soccer Events",
@@ -1602,24 +1726,18 @@
       {
         "id": "571",
         "name": "Sportdigital FUSSBALL"
+      },
+      {
+        "id": "3021",
+        "name": "Benfica TV"
+      },
+      {
+        "id": "3039",
+        "name": "beIN SPORTS USA"
       }
     ],
     "start_unix": 1798577100,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Cricket",
-    "date": "2026-12-29",
-    "time": "13:00",
-    "title": "🏏 Street Cricket Men's : Lahore Lions 🇵🇰 vs Hyderbad Hunters 🇵🇰",
-    "channels": [
-      {
-        "id": "156",
-        "name": "NLSE USA"
-      }
-    ],
-    "start_unix": 1798549200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Cricket",
@@ -1641,7 +1759,7 @@
       }
     ],
     "start_unix": 1798560000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Cricket",
@@ -1655,7 +1773,7 @@
       }
     ],
     "start_unix": 1798562700,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Cricket",
@@ -1689,7 +1807,7 @@
       }
     ],
     "start_unix": 1798587000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "MMA",
@@ -1702,16 +1820,40 @@
         "name": "DAZN UK"
       },
       {
+        "id": "1212",
+        "name": "Event SD Stream"
+      },
+      {
+        "id": "5004",
+        "name": "Oktagon Eng Feed"
+      },
+      {
         "id": "128",
         "name": "TVP Sport Poland"
       },
       {
         "id": "627",
         "name": "MagentaSport 6 Greece"
+      },
+      {
+        "id": "194",
+        "name": "RTL+"
+      },
+      {
+        "id": "5002",
+        "name": "JOJ Play"
+      },
+      {
+        "id": "5003",
+        "name": "No Cmmentary Feed"
+      },
+      {
+        "id": "5040",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798563600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Snooker",
@@ -1729,29 +1871,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Alpine Ski",
-    "date": "2026-12-29",
-    "time": "11:45",
-    "title": "⛷️ Gosau | Women's Slalom World Cup | Run 2 🇦🇹",
-    "channels": [
-      {
-        "id": "31",
-        "name": "TNT Sports 1 UK"
-      },
-      {
-        "id": "32",
-        "name": "TNT Sports 2 UK"
-      },
-      {
-        "id": "727",
-        "name": "ZDF DE"
-      }
-    ],
-    "start_unix": 1798544700,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Am. Football (NCAAF",
@@ -1766,10 +1886,14 @@
       {
         "id": "44",
         "name": "ESPN USA"
+      },
+      {
+        "id": "5043",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Am. Football (NCAAF",
@@ -1787,21 +1911,7 @@
       }
     ],
     "start_unix": 1798583400,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Basketball",
-    "date": "2026-12-29",
-    "time": "12:10",
-    "title": "🏀 East Asia Super League : Hou Chon Sports Club 🇲🇴 vs Busan KCC Egis 🇰🇷",
-    "channels": [
-      {
-        "id": "492",
-        "name": "beIN SPORTS Australia 2"
-      }
-    ],
-    "start_unix": 1798546200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Basketball",
@@ -1815,7 +1925,7 @@
       }
     ],
     "start_unix": 1798556400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Basketball",
@@ -1829,7 +1939,7 @@
       }
     ],
     "start_unix": 1798563600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Basketball",
@@ -1847,7 +1957,7 @@
       }
     ],
     "start_unix": 1798563600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Basketball",
@@ -1861,7 +1971,7 @@
       }
     ],
     "start_unix": 1798563600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Basketball",
@@ -1875,7 +1985,7 @@
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Basketball",
@@ -1889,7 +1999,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Basketball",
@@ -1903,7 +2013,7 @@
       }
     ],
     "start_unix": 1798574400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Basketball",
@@ -1917,7 +2027,7 @@
       }
     ],
     "start_unix": 1798578000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Basketball",
@@ -1931,7 +2041,7 @@
       }
     ],
     "start_unix": 1798579800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Basketball",
@@ -1945,7 +2055,7 @@
       }
     ],
     "start_unix": 1798583400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroCup Basketball",
@@ -1967,7 +2077,7 @@
       }
     ],
     "start_unix": 1798561800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroCup Basketball",
@@ -1989,7 +2099,7 @@
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroCup Basketball",
@@ -2007,7 +2117,7 @@
       }
     ],
     "start_unix": 1798569000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroCup Basketball",
@@ -2033,7 +2143,7 @@
       }
     ],
     "start_unix": 1798569000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroCup Basketball",
@@ -2051,7 +2161,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroCup Basketball",
@@ -2077,7 +2187,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroCup Basketball",
@@ -2095,7 +2205,7 @@
       }
     ],
     "start_unix": 1798572600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroCup Basketball",
@@ -2113,7 +2223,7 @@
       }
     ],
     "start_unix": 1798572600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroLeague Basketball",
@@ -2124,6 +2234,10 @@
       {
         "id": "14",
         "name": "Magenta Sport 307"
+      },
+      {
+        "id": "1209",
+        "name": "Event SD Stream"
       },
       {
         "id": "19",
@@ -2168,10 +2282,22 @@
       {
         "id": "101",
         "name": "Sportklub 1 Croatia"
+      },
+      {
+        "id": "3011",
+        "name": "Magenta Sport 307"
+      },
+      {
+        "id": "3025",
+        "name": "Nova Sports Prime Greece"
+      },
+      {
+        "id": "4120",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798566300,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroLeague Basketball",
@@ -2202,10 +2328,14 @@
       {
         "id": "144",
         "name": "5Sport Israel"
+      },
+      {
+        "id": "3012",
+        "name": "Magenta Sport 310"
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroLeague Basketball",
@@ -2240,10 +2370,14 @@
       {
         "id": "147",
         "name": "5Stars Israel"
+      },
+      {
+        "id": "3013",
+        "name": "Magenta Sport 311"
       }
     ],
     "start_unix": 1798572600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroLeague Basketball",
@@ -2274,10 +2408,14 @@
       {
         "id": "103",
         "name": "Sportklub 3 Croatia"
+      },
+      {
+        "id": "3014",
+        "name": "Magenta Sport 312"
       }
     ],
     "start_unix": 1798573500,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "EuroLeague Basketball",
@@ -2324,10 +2462,14 @@
       {
         "id": "146",
         "name": "Sport 5 Live Israel"
+      },
+      {
+        "id": "3015",
+        "name": "Magenta Sport 313"
       }
     ],
     "start_unix": 1798574400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Spain - Liga W Basketball",
@@ -2341,7 +2483,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Spain - Liga W Basketball",
@@ -2355,7 +2497,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Spain - Liga W Basketball",
@@ -2369,7 +2511,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Spain - Liga W Basketball",
@@ -2383,7 +2525,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Spain - Liga W Basketball",
@@ -2397,7 +2539,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Spain - Liga W Basketball",
@@ -2411,7 +2553,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Spain - Liga W Basketball",
@@ -2425,7 +2567,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Spain - Liga W Basketball",
@@ -2439,7 +2581,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "NBA G-League Basketball",
@@ -2453,7 +2595,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "NBA G-League Basketball",
@@ -2467,7 +2609,7 @@
       }
     ],
     "start_unix": 1798574400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "NBA G-League Basketball",
@@ -2481,7 +2623,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "NBA G-League Basketball",
@@ -2495,7 +2637,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "NBA G-League Basketball",
@@ -2509,7 +2651,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2523,7 +2665,7 @@
       }
     ],
     "start_unix": 1798563600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2537,7 +2679,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2551,7 +2693,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2565,7 +2707,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2579,7 +2721,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2593,7 +2735,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2607,7 +2749,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2621,7 +2763,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2635,7 +2777,7 @@
       }
     ],
     "start_unix": 1798574400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2649,7 +2791,7 @@
       }
     ],
     "start_unix": 1798576200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2663,7 +2805,7 @@
       }
     ],
     "start_unix": 1798581600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2677,7 +2819,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2691,7 +2833,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2705,7 +2847,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2719,7 +2861,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2733,7 +2875,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2747,7 +2889,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2761,7 +2903,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2775,7 +2917,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2789,7 +2931,7 @@
       }
     ],
     "start_unix": 1798587000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2803,7 +2945,7 @@
       }
     ],
     "start_unix": 1798587000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Basketball",
@@ -2817,7 +2959,7 @@
       }
     ],
     "start_unix": 1798587000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2831,7 +2973,7 @@
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2845,7 +2987,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2859,7 +3001,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2873,7 +3015,7 @@
       }
     ],
     "start_unix": 1798574400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2887,7 +3029,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2901,7 +3043,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2915,7 +3057,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2929,7 +3071,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2943,7 +3085,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2957,7 +3099,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2971,7 +3113,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2985,7 +3127,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -2999,7 +3141,7 @@
       }
     ],
     "start_unix": 1798587000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -3013,7 +3155,7 @@
       }
     ],
     "start_unix": 1798587000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Women's College Basketball",
@@ -3027,165 +3169,7 @@
       }
     ],
     "start_unix": 1798587000,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Cycling",
-    "date": "2026-12-29",
-    "time": "12:30",
-    "title": "🚴 World Cup | Besançon Women 🇫🇷",
-    "channels": [
-      {
-        "id": "34",
-        "name": "TNT Sports 4 UK"
-      },
-      {
-        "id": "1033",
-        "name": "ČT Sport CZ"
-      },
-      {
-        "id": "58",
-        "name": "EuroSport 2 Poland"
-      },
-      {
-        "id": "525",
-        "name": "EuroSport 2 Spain"
-      },
-      {
-        "id": "773",
-        "name": "EuroSport 2 France"
-      },
-      {
-        "id": "232",
-        "name": "Eurosport 2 SE"
-      },
-      {
-        "id": "879",
-        "name": "EuroSport 2 Italy"
-      },
-      {
-        "id": "42",
-        "name": "EuroSport 2 Greece"
-      },
-      {
-        "id": "904",
-        "name": "EuroSport 2 PT"
-      },
-      {
-        "id": "895",
-        "name": "EuroSport 2 CZ"
-      }
-    ],
-    "start_unix": 1798547400,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Cycling",
-    "date": "2026-12-29",
-    "time": "14:00",
-    "title": "🚴 World Cup | Besançon Men 🇫🇷",
-    "channels": [
-      {
-        "id": "34",
-        "name": "TNT Sports 4 UK"
-      },
-      {
-        "id": "1033",
-        "name": "ČT Sport CZ"
-      },
-      {
-        "id": "58",
-        "name": "EuroSport 2 Poland"
-      },
-      {
-        "id": "525",
-        "name": "EuroSport 2 Spain"
-      },
-      {
-        "id": "773",
-        "name": "EuroSport 2 France"
-      },
-      {
-        "id": "232",
-        "name": "Eurosport 2 SE"
-      },
-      {
-        "id": "879",
-        "name": "EuroSport 2 Italy"
-      },
-      {
-        "id": "42",
-        "name": "EuroSport 2 Greece"
-      },
-      {
-        "id": "904",
-        "name": "EuroSport 2 PT"
-      },
-      {
-        "id": "895",
-        "name": "EuroSport 2 CZ"
-      }
-    ],
-    "start_unix": 1798552800,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Darts",
-    "date": "2026-12-29",
-    "time": "12:30",
-    "title": "🎯 World Darts Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "channels": [
-      {
-        "id": "60",
-        "name": "Sky Sports F1 UK"
-      },
-      {
-        "id": "36",
-        "name": "Sky Sports+ UK"
-      },
-      {
-        "id": "38",
-        "name": "Sky Sports Main Event"
-      },
-      {
-        "id": "588",
-        "name": "Sky Sport 1 NZ"
-      },
-      {
-        "id": "427",
-        "name": "DAZN2 DE"
-      },
-      {
-        "id": "1022",
-        "name": "Nova SPORT 2 CZ"
-      },
-      {
-        "id": "641",
-        "name": "Sport1 DE"
-      },
-      {
-        "id": "75",
-        "name": "Canal+ Sport 5 Poland"
-      },
-      {
-        "id": "260",
-        "name": "Arena Adrenalin"
-      },
-      {
-        "id": "73",
-        "name": "CANAL+ Sport 2 Poland"
-      },
-      {
-        "id": "412",
-        "name": "SuperSport Grandstand"
-      },
-      {
-        "id": "940",
-        "name": "Arena Sport 5 Serbia"
-      }
-    ],
-    "start_unix": 1798547400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Darts",
@@ -3239,7 +3223,7 @@
       }
     ],
     "start_unix": 1798570800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Bowling",
@@ -3253,7 +3237,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Handball",
@@ -3267,7 +3251,7 @@
       }
     ],
     "start_unix": 1798571700,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Handball",
@@ -3281,54 +3265,12 @@
       }
     ],
     "start_unix": 1798572600,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Horse Racing",
-    "date": "2026-12-29",
-    "time": "11:30",
-    "title": "🏇 Live racing from around the UK",
-    "channels": [
-      {
-        "id": "554",
-        "name": "Sky Sports Racing UK"
-      }
-    ],
-    "start_unix": 1798543800,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Horse Racing",
-    "date": "2026-12-29",
-    "time": "12:00",
-    "title": "🏇 Live racing from Kelso, Limerick and Leopardstown",
-    "channels": [
-      {
-        "id": "555",
-        "name": "Racing TV UK"
-      }
-    ],
-    "start_unix": 1798545600,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Horse Racing",
-    "date": "2026-12-29",
-    "time": "13:30",
-    "title": "🏇 Live racing from Newbury, Doncaster and Leopardstown",
-    "channels": [
-      {
-        "id": "353",
-        "name": "ITV 4 UK"
-      }
-    ],
-    "start_unix": 1798551000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "KHL/MHL Ice Hockey",
     "date": "2026-12-29",
-    "time": "14:01",
+    "time": "17:42",
     "title": "Russia KHL/MHL",
     "channels": [
       {
@@ -3336,13 +3278,13 @@
         "name": "KHL TV"
       }
     ],
-    "start_unix": 1798552860,
-    "scraped_at_unix": 1798554187
+    "start_unix": 1798566120,
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "KHL/MHL Ice Hockey",
     "date": "2026-12-29",
-    "time": "14:01",
+    "time": "17:42",
     "title": "Russia KHL/MHL",
     "channels": [
       {
@@ -3350,8 +3292,8 @@
         "name": "KHL Prime"
       }
     ],
-    "start_unix": 1798552860,
-    "scraped_at_unix": 1798554187
+    "start_unix": 1798566120,
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3365,7 +3307,7 @@
       }
     ],
     "start_unix": 1798559100,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3379,7 +3321,7 @@
       }
     ],
     "start_unix": 1798561800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3393,7 +3335,7 @@
       }
     ],
     "start_unix": 1798565400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3404,10 +3346,14 @@
       {
         "id": "706",
         "name": "TV4 Sport Live 4 Sweden"
+      },
+      {
+        "id": "3064",
+        "name": "TV4 Sport Live 4 Sweden"
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3418,10 +3364,14 @@
       {
         "id": "705",
         "name": "TV4 Sport Live 3 Sweden"
+      },
+      {
+        "id": "3063",
+        "name": "TV4 Sport Live 3 Sweden"
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3432,10 +3382,14 @@
       {
         "id": "700",
         "name": "TV4 Hockey Sweden"
+      },
+      {
+        "id": "3065",
+        "name": "TV4 Hockey Sweden"
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3446,10 +3400,14 @@
       {
         "id": "707",
         "name": "TV4 Sportkanalen Sweden"
+      },
+      {
+        "id": "3066",
+        "name": "TV4 Sportkanalen Sweden"
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3460,10 +3418,14 @@
       {
         "id": "703",
         "name": "TV4 Sport Live 1 Sweden"
+      },
+      {
+        "id": "3061",
+        "name": "TV4 Sport Live 1 Sweden"
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3474,10 +3436,28 @@
       {
         "id": "704",
         "name": "TV4 Sport Live 2 Sweden"
+      },
+      {
+        "id": "3062",
+        "name": "TV4 Sport Live 2 Sweden"
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
+  },
+  {
+    "category": "Ice Hockey",
+    "date": "2026-12-29",
+    "time": "18:00",
+    "title": "🏒 Sweden - HockeyAllsvenskan : Ostersunds IK vs Mora IK",
+    "channels": [
+      {
+        "id": "3067",
+        "name": "TV4 Live Sweden"
+      }
+    ],
+    "start_unix": 1798567200,
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3491,7 +3471,7 @@
       }
     ],
     "start_unix": 1798569000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3502,10 +3482,14 @@
       {
         "id": "24",
         "name": "Magenta Sport 306"
+      },
+      {
+        "id": "3097",
+        "name": "Magenta Sport 306"
       }
     ],
     "start_unix": 1798569000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3516,10 +3500,14 @@
       {
         "id": "25",
         "name": "Magenta Sport 302"
+      },
+      {
+        "id": "4000",
+        "name": "Magenta Sport 302"
       }
     ],
     "start_unix": 1798569000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3530,10 +3518,14 @@
       {
         "id": "26",
         "name": "Magenta Sport 305"
+      },
+      {
+        "id": "3098",
+        "name": "Magenta Sport 305"
       }
     ],
     "start_unix": 1798569000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3544,10 +3536,14 @@
       {
         "id": "27",
         "name": "Magenta Sport 304"
+      },
+      {
+        "id": "3096",
+        "name": "Magenta Sport 304"
       }
     ],
     "start_unix": 1798569000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3558,28 +3554,14 @@
       {
         "id": "28",
         "name": "Magenta Sport 303"
+      },
+      {
+        "id": "3099",
+        "name": "Magenta Sport 303"
       }
     ],
     "start_unix": 1798569000,
-    "scraped_at_unix": 1798554187
-  },
-  {
-    "category": "Ice Hockey",
-    "date": "2026-12-29",
-    "time": "14:10",
-    "title": "🏒 Spengler Cup – Ilves 🇫🇮 vs HC Davos 🇨🇭",
-    "channels": [
-      {
-        "id": "47",
-        "name": "Polsat Sport 1 Poland"
-      },
-      {
-        "id": "1201",
-        "name": "Event SD Stream"
-      }
-    ],
-    "start_unix": 1798553400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ice Hockey",
@@ -3593,7 +3575,7 @@
       }
     ],
     "start_unix": 1798571700,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "World U20 Ice Hockey",
@@ -3620,10 +3602,14 @@
       {
         "id": "1033",
         "name": "ČT Sport CZ"
+      },
+      {
+        "id": "5042",
+        "name": "Backup Stream"
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "World U20 Ice Hockey",
@@ -3649,7 +3635,7 @@
       }
     ],
     "start_unix": 1798576200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "World U20 Ice Hockey",
@@ -3675,7 +3661,7 @@
       }
     ],
     "start_unix": 1798585200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Ice Hockey",
@@ -3689,7 +3675,7 @@
       }
     ],
     "start_unix": 1798578000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Ice Hockey",
@@ -3703,7 +3689,7 @@
       }
     ],
     "start_unix": 1798578000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Men's College Ice Hockey",
@@ -3717,7 +3703,7 @@
       }
     ],
     "start_unix": 1798581600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "AHL Ice Hockey",
@@ -3731,7 +3717,7 @@
       }
     ],
     "start_unix": 1798587000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "ECHL Ice Hockey",
@@ -3745,7 +3731,7 @@
       }
     ],
     "start_unix": 1798581900,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "ECHL Ice Hockey",
@@ -3759,7 +3745,7 @@
       }
     ],
     "start_unix": 1798587000,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Ski Jumping",
@@ -3813,7 +3799,7 @@
       }
     ],
     "start_unix": 1798556400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Volleyball",
@@ -3827,7 +3813,7 @@
       }
     ],
     "start_unix": 1798556400,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Volleyball",
@@ -3841,7 +3827,7 @@
       }
     ],
     "start_unix": 1798561800,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Volleyball",
@@ -3855,7 +3841,7 @@
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Volleyball",
@@ -3869,7 +3855,7 @@
       }
     ],
     "start_unix": 1798567200,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   },
   {
     "category": "Volleyball",
@@ -3883,6 +3869,6 @@
       }
     ],
     "start_unix": 1798572600,
-    "scraped_at_unix": 1798554187
+    "scraped_at_unix": 1798566361
   }
 ]
